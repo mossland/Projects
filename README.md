@@ -30,7 +30,7 @@ SignalMap은 한국 유튜브 채널을 중심으로 뉴스·매크로 피드까
 - [Homepage](https://signalmap.moss.land/)
 
 ### 2026 MOSS.AO (Agentic Orchestrator)
-MOSS.AO는 여러 AI 에이전트를 오케스트레이션하여 소프트웨어를 자율적으로 설계·구현하는 오픈소스 엔진(agentic-orchestrator)으로, 모스랜드 피지컬 AI(Physical AI) 생태계를 위한 인프라입니다. 로컬 LLM(Ollama)과 API 기반 모델을 하이브리드로 라우팅하며, 발산(divergence)·수렴(convergence)·계획(planning) 단계를 거치는 다중 에이전트 협업으로 Web3·피지컬 AI 서비스를 발굴하고 구현합니다. [ao.moss.land](https://ao.moss.land/)에서 실시간 파이프라인 대시보드가 운영 중입니다. (MIT 라이선스)
+MOSS.AO는 여러 AI 에이전트를 오케스트레이션하여 소프트웨어를 자율적으로 설계·구현하는 오픈소스 엔진(agentic-orchestrator)으로, 모스랜드 피지컬 AI(Physical AI) 생태계를 위한 인프라입니다. 발산(divergence)·수렴(convergence)·계획(planning) 단계를 거치는 다중 에이전트 협업으로 Web3·피지컬 AI 서비스를 발굴하고 계획 초안을 작성합니다. 2026-12-06에 유료 모델 생성을 중지해 지금은 로컬 모델(Ollama)로만 토론하며, 새 계획은 승격되지 않습니다. [ao.moss.land](https://ao.moss.land/)에서 실시간 파이프라인 대시보드가 운영 중입니다. (MIT 라이선스)
 
 - [Homepage](https://ao.moss.land/)
 - [GitHub](https://github.com/MosslandOpenDevs/agentic-orchestrator)
