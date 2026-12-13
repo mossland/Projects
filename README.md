@@ -253,3 +253,7 @@ Blockchain Game Jam Seoul은 블록체인 리서치 그룹인 논스(Nonce) 커�
 
 - [Trailer](https://www.youtube.com/watch?v=dXG6vp8MtTU)
 - [Press](https://decenter.kr/NewsView/1S3E9SRMYB/GZ03)
+
+---
+
+작성 방식: **AI 보조 · 사람 검토** (2026년 12월 MOSS.AO 소개 수정분) · [AI 생성 콘텐츠 표시 정책 v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
